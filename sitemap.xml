@@ -18,4 +18,22 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://gtpropulsivelanders.org/press.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://gtpropulsivelanders.org/press/2025-11-09-hotfire.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://gtpropulsivelanders.org/contact.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
 </urlset>
